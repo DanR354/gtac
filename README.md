@@ -1,9 +1,7 @@
 # GTAC
 
-Landing page for GTAC, a fan-run GTA VI community Discord. Plain HTML and CSS, no build step.
+The built GTAC site: GTA VI mods and a PC port tracker, at https://danr354.github.io/gtac/. This repo holds the finished files only; edit the source project and rebuild rather than changing them here.
 
-Placeholders in `[BRACKETS]` in `index.html` still need filling in.
+It is a prototype. Every mod, port, member and number is sample data, and sign-in, uploads and downloads are stand-ins.
 
-Photos by Matthew Payne and Hiep Duong on Unsplash.
-
-Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Photos are from Unsplash.
