@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GTAC | GTA VI community Discord</title>
+  <meta name="description" content="GTAC is a fan-run GTA VI community on Discord. Meet players, form crews, share clips and talk about the game every day.">
+  <meta name="theme-color" content="#2E2BC9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23160935'/%3E%3Cpath d='M21.5 11.5A7 7 0 1 0 23 17h-6' fill='none' stroke='%23FF7CC8' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Shared shapes, referenced with <use> -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs><path id="frond" d="M0 0C40-40 110-45 170 20L152 10 158 36 138-3 142 38 124-10 124 36 109-16 105 33 93-20 86 28 77-22 68 22 61-21 50 16 45-19 34 8 30-14 14 4Z"/></defs>
+  <symbol id="palm" viewBox="0 0 400 620" overflow="visible">
+    <g transform="translate(200 170)">
+      <path d="M-8-4C-4 140 12 290 6 460L-12 1060 48 1060 38 460C36 290 18 140 9-4Z"/>
+      <g>
+        <use href="#frond" transform="rotate(-62)"/>
+        <use href="#frond" transform="rotate(-24) scale(1.08)"/>
+        <use href="#frond" transform="rotate(14)"/>
+        <use href="#frond" transform="rotate(50) scale(.86)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(-48) scale(.96)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(-14) scale(1.1)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(20)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(56) scale(.84)"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="icon-sparkle" viewBox="0 0 24 24">
+    <path d="M11 3.5c.9 5 2.6 6.7 7.5 7.5-4.9.8-6.6 2.5-7.5 7.5-.9-5-2.6-6.7-7.5-7.5 4.9-.8 6.6-2.5 7.5-7.5Z"/>
+    <path d="M19 16v5M16.5 18.5h5"/>
+  </symbol>
+  <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M4 6.5h16v13.5H4zM4 11h16M8.5 4v4M15.5 4v4"/></symbol>
+  <symbol id="icon-chat" viewBox="0 0 24 24">
+    <path d="M20.5 11.5a7.5 7.5 0 0 1-7.5 7.5H5l-1.5 2v-9.5A7.5 7.5 0 0 1 11 4h2a7.5 7.5 0 0 1 7.5 7.5Z"/>
+    <path d="M8.5 10h7M8.5 13.5h4.5"/>
+  </symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="logo-link" href="#top" aria-label="GTAC, back to top"><span class="logo">GTAC</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#inside">Inside the server</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--small" href="https://discord.gg/[YOUR-INVITE]">Join the Discord</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <svg class="palm palm--top" viewBox="0 0 400 620" aria-hidden="true" focusable="false"><use href="#palm"/></svg>
+    <svg class="palm palm--bottom" viewBox="0 0 400 620" aria-hidden="true" focusable="false"><use href="#palm"/></svg>
+
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow eyebrow--hero"><span class="pulse" aria-hidden="true"></span>GTA VI community · Discord</p>
+        <h1 id="hero-title">Your crew for <span class="shine">everything GTA&nbsp;VI.</span></h1>
+        <p class="hero__sub">GTAC is where players meet up, form crews, share clips and talk about the game — every day, not just on launch week.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://discord.gg/[YOUR-INVITE]">
+            <svg class="btn__icon" aria-hidden="true" focusable="false"><use href="#icon-chat"/></svg>
+            Join the Discord
+          </a>
+          <a class="btn btn--secondary" href="#inside">See what's inside<svg class="btn__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow"/></svg></a>
+        </div>
+        <ul class="stats">
+          <li><strong>[MEMBERS]</strong> <span>members</span></li>
+          <li><strong>[ONLINE]</strong> <span>online now</span></li>
+          <li><strong>[YEAR]</strong> <span>founded</span></li>
+        </ul>
+      </div>
+
+      <figure class="hero__photo">
+        <img
+          src="https://images.unsplash.com/photo-1561532325-6bb975ae3fc7?w=960&amp;h=1200&amp;q=80&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1561532325-6bb975ae3fc7?w=480&amp;h=600&amp;q=80&amp;auto=format&amp;fit=crop 480w,
+                  https://images.unsplash.com/photo-1561532325-6bb975ae3fc7?w=720&amp;h=900&amp;q=80&amp;auto=format&amp;fit=crop 720w,
+                  https://images.unsplash.com/photo-1561532325-6bb975ae3fc7?w=960&amp;h=1200&amp;q=80&amp;auto=format&amp;fit=crop 960w"
+          sizes="(min-width: 900px) 440px, calc(100vw - 40px)"
+          width="960" height="1200" fetchpriority="high"
+          alt="Tall palm trees in silhouette on Venice Beach at sunset, under a pink, purple and deep blue sky">
+        <div class="chip chip--online"><span class="pulse" aria-hidden="true"></span><p><strong>[ONLINE]</strong> online now</p></div>
+        <div class="chip chip--event"><span class="tile tile--small"><svg aria-hidden="true" focusable="false"><use href="#icon-calendar"/></svg></span><p><strong>Crew heist night</strong><br>[DAY], [TIME] UK</p></div>
+        <figcaption class="credit">Photo by <a href="https://unsplash.com/@matthewapayne?utm_source=gtac&amp;utm_medium=referral">Matthew Payne</a> on <a href="https://unsplash.com/?utm_source=gtac&amp;utm_medium=referral">Unsplash</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><svg class="badge__icon" aria-hidden="true" focusable="false"><use href="#icon-sparkle"/></svg>About</p>
+        <h2 id="about-title">A community, <span class="shine">not a comment section.</span></h2>
+        <p class="lede">GTAC isn't just another Discord server — it's where fans of GTA VI come together to play, share and connect. Real players. Real conversations. Zero noise.</p>
+        <p class="lede">Whether you're a seasoned getaway driver or just getting started, there's a place for you here. Say hello, find your people and make every session count.</p>
+      </div>
+      <figure class="about__photo reveal">
+        <img
+          src="https://images.unsplash.com/photo-1600998837340-4887228e311f?w=1600&amp;q=80&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1600998837340-4887228e311f?w=800&amp;q=80&amp;auto=format&amp;fit=crop 800w,
+                  https://images.unsplash.com/photo-1600998837340-4887228e311f?w=1200&amp;q=80&amp;auto=format&amp;fit=crop 1200w,
+                  https://images.unsplash.com/photo-1600998837340-4887228e311f?w=1600&amp;q=80&amp;auto=format&amp;fit=crop 1600w,
+                  https://images.unsplash.com/photo-1600998837340-4887228e311f?w=2400&amp;q=80&amp;auto=format&amp;fit=crop 2400w"
+          sizes="(min-width: 1200px) 1160px, calc(100vw - 40px)"
+          width="1600" height="1067" loading="lazy"
+          alt="A car with its headlights on drives along a curving city street at night, the wet road lit blue, purple and pink by neon signs">
+        <figcaption class="credit">Photo by <a href="https://unsplash.com/@hiepdaiduong93?utm_source=gtac&amp;utm_medium=referral">Hiep Duong</a> on <a href="https://unsplash.com/?utm_source=gtac&amp;utm_medium=referral">Unsplash</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="inside" aria-labelledby="inside-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><svg class="badge__icon" aria-hidden="true" focusable="false"><use href="#icon-sparkle"/></svg>Inside the server</p>
+        <h2 id="inside-title">Everything you need. <span class="shine">Nothing you don't.</span></h2>
+        <p class="lede">One server, endless possibilities. From your first crew to your best clip, GTAC brings it all together in one place.</p>
+      </div>
+      <ul class="cards">
+        <li class="card reveal">
+          <span class="tile"><svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.6c2.2.8 3.5 2.7 3.5 5.4"/></svg></span>
+          <h3>Crews &amp; LFG</h3>
+          <p>Find your perfect crew in seconds and never roll solo again.</p>
+        </li>
+        <li class="card reveal">
+          <span class="tile"><svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h13v13.5A1.5 1.5 0 0 0 18.5 20H5.5A1.5 1.5 0 0 1 4 18.5V5Z"/><path d="M17 9h3v9.5a1.5 1.5 0 0 1-3 0M7.5 8.5h6v3.5h-6zM7.5 15.5h6"/></svg></span>
+          <h3>News &amp; updates</h3>
+          <p>Stay ahead of the curve with every patch, drop and announcement.</p>
+        </li>
+        <li class="card reveal">
+          <span class="tile"><svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7H7l1.8-2.5h6.4L17 7h2.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-9Z"/><circle cx="12" cy="12.8" r="3.5"/></svg></span>
+          <h3>Clips &amp; screenshots</h3>
+          <p>Turn your best moments into stories the whole server will love.</p>
+        </li>
+        <li class="card reveal">
+          <span class="tile"><svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4Z"/><path d="M9 4v14M15 6v14"/></svg></span>
+          <h3>Help &amp; guides</h3>
+          <p>Level up faster with tips and walkthroughs from players who get it.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><svg class="badge__icon" aria-hidden="true" focusable="false"><use href="#icon-sparkle"/></svg>Events</p>
+        <h2 id="events-title">There's always <span class="shine">something happening.</span></h2>
+        <p class="lede">Show up, team up and make memories. Every event is built around one simple idea: games are better together.</p>
+      </div>
+      <ul class="events">
+        <li class="event reveal">
+          <span class="event__day">[DAY]</span>
+          <h3>Crew heist night</h3>
+          <span class="event__time">[TIME] UK</span>
+        </li>
+        <li class="event reveal">
+          <span class="event__day">[DAY]</span>
+          <h3>Car meet &amp; photo contest</h3>
+          <span class="event__time">[TIME] UK</span>
+        </li>
+        <li class="event reveal">
+          <span class="event__day">[DAY]</span>
+          <h3>Race series</h3>
+          <span class="event__time">[TIME] UK</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><svg class="badge__icon" aria-hidden="true" focusable="false"><use href="#icon-sparkle"/></svg>Rules</p>
+        <h2 id="rules-title">Keep it <span class="shine">good.</span></h2>
+        <p class="lede">Four simple rules. One great community.</p>
+      </div>
+      <ul class="rules">
+        <li class="reveal">
+          <span class="rules__num" aria-hidden="true">01</span>
+          <h3>Be decent</h3>
+          <p>No harassment, hate speech or pile-ons. Argue about the game, not the person.</p>
+        </li>
+        <li class="reveal">
+          <span class="rules__num" aria-hidden="true">02</span>
+          <h3>No cheats or piracy</h3>
+          <p>Don't share, sell or ask for cheats, cracks or leaked files.</p>
+        </li>
+        <li class="reveal">
+          <span class="rules__num" aria-hidden="true">03</span>
+          <h3>Tag spoilers</h3>
+          <p>Use spoiler tags for story and missions. Not everyone has finished it.</p>
+        </li>
+        <li class="reveal">
+          <span class="rules__num" aria-hidden="true">04</span>
+          <h3>Right channel</h3>
+          <p>Post things where people will look for them. Mods may move what's misplaced.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sister-title">
+    <div class="wrap">
+      <div class="banner reveal">
+        <div class="banner__text">
+          <h2 id="sister-title">Looking for PC port news or mods?</h2>
+          <p>Port tracking and mods live on [SISTER SITE].</p>
+        </div>
+        <!-- Replace [SISTER-SITE-URL] with the sister site's address -->
+        <a class="btn btn--primary" href="https://[SISTER-SITE-URL]">Visit [SISTER SITE]<svg class="btn__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <div class="section-head">
+        <p class="eyebrow"><svg class="badge__icon" aria-hidden="true" focusable="false"><use href="#icon-sparkle"/></svg>FAQ</p>
+        <h2 id="faq-title">Got questions? <span class="shine">We've got answers.</span></h2>
+        <p class="lede">Everything you need to know before you jump in.</p>
+      </div>
+      <div class="faq__list">
+        <details open>
+          <summary>Is it free to join?<svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p>Yes. All you need is a Discord account, which is free too.</p>
+        </details>
+        <details>
+          <summary>Which platforms?<svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p>Players on PlayStation 5 and Xbox Series X|S are both welcome. The server itself works anywhere Discord does: phone, desktop or browser.</p>
+        </details>
+        <details>
+          <summary>How do I become a mod?<svg class="faq__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p>Be active, be helpful and follow the rules. When we need more mods, we ask in the server and choose from regular members.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__row">
+    <p>© [YEAR] GTAC. A fan-run community.</p>
+    <p>Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</p>
+  </div>
+</footer>
+
+</body>
+</html>
